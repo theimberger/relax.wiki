@@ -2,9 +2,9 @@ Below are the MVP (minimum viable product) features for Relax.
 
 
 
-1. ## Account creation, login, and guest/demo login
-2. ## A production README
-3. ## Hosting on Heroku
+1. ### Account creation, login, and guest/demo login
+2. ### A production README
+3. ### Hosting on Heroku
 
 ***
 
