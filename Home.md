@@ -6,3 +6,4 @@ Wiki documentation for the Relax app.
 * [Component Hierarchy](https://github.com/theimberger/relax/wiki/Component-Hierachy)
 * [Schema](https://github.com/theimberger/relax/wiki/Schema)
 * [Sample State](https://github.com/theimberger/relax/wiki/Sample-State)
+* [Routes](https://github.com/theimberger/relax/wiki/Routes)
