@@ -5,3 +5,4 @@ Wiki documentation for the Relax app.
 * [Wireframes](https://github.com/theimberger/relax/wiki/Wireframes)
 * [Component Hierarchy](https://github.com/theimberger/relax/wiki/Component-Hierachy)
 * [Schema](https://github.com/theimberger/relax/wiki/Schema)
+* [Sample State](https://github.com/theimberger/relax/wiki/Sample-State)
